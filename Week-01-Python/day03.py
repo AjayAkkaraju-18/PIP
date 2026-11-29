@@ -45,6 +45,20 @@ print(new_numbers)
 
 # dictionary
 
+# frequency of characters in a word
+
+word = input("Enter a word: ")
+
+frequency = {}
+
+for i in word:
+    if i in frequency:
+        frequency[i] += 1
+    else:
+        frequency[i] = 1
+
+print(frequency)
+
 products = {
     "bat": 1500,
     "shoes": 2500,
