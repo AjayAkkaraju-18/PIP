@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "name": "Tomato",
+    "price": 40,
+    "unit": "kg",
+    "stock": 25,
+    "emoji": "🍅",
+    "description": "Fresh red farm tomatoes"
+  },
+  {
+    "id": 2,
+    "name": "Carrot",
+    "price": 55,
+    "unit": "kg",
+    "stock": 18,
+    "emoji": "🥕",
+    "description": "Crunchy orange carrots"
+  },
+  {
+    "id": 3,
+    "name": "Broccoli",
+    "price": 90,
+    "unit": "kg",
+    "stock": 10,
+    "emoji": "🥦",
+    "description": "Green and healthy broccoli"
+  },
+  {
+    "id": 4,
+    "name": "Corn",
+    "price": 20,
+    "unit": "piece",
+    "stock": 40,
+    "emoji": "🌽",
+    "description": "Sweet golden corn"
+  },
+  {
+    "id": 5,
+    "name": "corn",
+    "price": 35.0,
+    "unit": "kg",
+    "stock": 5,
+    "emoji": "🥕",
+    "description": "sweet corn"
+  },
+  {
+    "id": 1,
+    "name": "Tomato",
+    "price": 40,
+    "unit": "kg",
+    "stock": 25,
+    "emoji": "🍅",
+    "description": "Fresh red farm tomatoes"
+  },
+  {
+    "id": 2,
+    "name": "Carrot",
+    "price": 55,
+    "unit": "kg",
+    "stock": 18,
+    "emoji": "🥕",
+    "description": "Crunchy orange carrots"
+  },
+  {
+    "id": 3,
+    "name": "Broccoli",
+    "price": 90,
+    "unit": "kg",
+    "stock": 10,
+    "emoji": "🥦",
+    "description": "Green and healthy broccoli"
+  },
+  {
+    "id": 4,
+    "name": "Corn",
+    "price": 20,
+    "unit": "piece",
+    "stock": 40,
+    "emoji": "🌽",
+    "description": "Sweet golden corn"
+  },
+  {
+    "id": 5,
+    "name": "corn",
+    "price": 35.0,
+    "unit": "kg",
+    "stock": 5,
+    "emoji": "🥕",
+    "description": "sweet corn"
+  },
+  {
+    "id": 1,
+    "name": "Tomato",
+    "price": 40,
+    "unit": "kg",
+    "stock": 25,
+    "emoji": "🍅",
+    "description": "Fresh red farm tomatoes"
+  },
+  {
+    "id": 2,
+    "name": "Carrot",
+    "price": 55,
+    "unit": "kg",
+    "stock": 18,
+    "emoji": "🥕",
+    "description": "Crunchy orange carrots"
+  },
+  {
+    "id": 3,
+    "name": "Broccoli",
+    "price": 90,
+    "unit": "kg",
+    "stock": 10,
+    "emoji": "🥦",
+    "description": "Green and healthy broccoli"
+  },
+  {
+    "id": 4,
+    "name": "Corn",
+    "price": 20,
+    "unit": "piece",
+    "stock": 40,
+    "emoji": "🌽",
+    "description": "Sweet golden corn"
+  },
+  {
+    "id": 5,
+    "name": "corn",
+    "price": 35.0,
+    "unit": "kg",
+    "stock": 5,
+    "emoji": "🥕",
+    "description": "sweet corn"
+  },
+  
+  {
+    "id": 4,
+    "name": "Corn",
+    "price": 20,
+    "unit": "piece",
+    "stock": 40,
+    "emoji": "🌽",
+    "description": "Sweet golden corn"
+  },
+  {
+    "id": 5,
+    "name": "corn",
+    "price": 35.0,
+    "unit": "kg",
+    "stock": 5,
+    "emoji": "🥕",
+    "description": "sweet corn"
+  },
+  {
+    "id": 1,
+    "name": "Tomato",
+    "price": 40,
+    "unit": "kg",
+    "stock": 25,
+    "emoji": "🍅",
+    "description": "Fresh red farm tomatoes"
+  },
+  {
+    "id": 2,
+    "name": "Carrot",
+    "price": 55,
+    "unit": "kg",
+    "stock": 18,
+    "emoji": "🥕",
+    "description": "Crunchy orange carrots"
+  },
+  {
+    "id": 3,
+    "name": "Broccoli",
+    "price": 90,
+    "unit": "kg",
+    "stock": 10,
+    "emoji": "🥦",
+    "description": "Green and healthy broccoli"
+  },
+  {
+    "id": 4,
+    "name": "Corn",
+    "price": 20,
+    "unit": "piece",
+    "stock": 40,
+    "emoji": "🌽",
+    "description": "Sweet golden corn"
+  },
+  {
+    "id": 5,
+    "name": "corn",
+    "price": 35.0,
+    "unit": "kg",
+    "stock": 5,
+    "emoji": "🥕",
+    "description": "sweet corn"
+  }
+]

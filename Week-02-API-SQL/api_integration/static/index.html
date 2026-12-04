@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veggie Store</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>🥬 Veggie Store</h1>
+    <button id="addBtn" class="btn btn-primary">+ Add Vegetable</button>
+  </header>
+
+  <main>
+    <div id="cards" class="cards"></div>
+    <p id="empty" class="empty hidden">No vegetables yet. Click "Add Vegetable" to create one.</p>
+  </main>
+
+  <!-- Add / Edit form (modal) -->
+  <div id="modal" class="modal hidden">
+    <form id="vegForm" class="modal-content">
+      <h2 id="formTitle">Add Vegetable</h2>
+      <input type="hidden" id="vegId" />
+
+      <label>Name <input id="name" required /></label>
+      <label>Emoji <input id="emoji" value="🥕" maxlength="4" /></label>
+      <div class="row">
+        <label>Price (₹) <input id="price" type="number" min="0" step="0.01" required /></label>
+        <label>Unit <input id="unit" value="kg" /></label>
+      </div>
+      <label>Stock <input id="stock" type="number" min="0" value="0" /></label>
+      <label>Description <textarea id="description" rows="2"></textarea></label>
+
+      <div class="actions">
+        <button type="button" id="cancelBtn" class="btn">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
